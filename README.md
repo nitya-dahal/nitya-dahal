@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FEE39F&height=130&section=header&text=Nitya%20Dahal&fontSize=42&fontColor=AD6D15&fontAlignY=38&desc=BSc%20Computer%20Science%20(Data%20Analytics)&descAlignY=60&descSize=16&descColor=FEE39F&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FEE39F&height=200&section=header&text=Nitya%20Dahal&fontSize=42&fontColor=AD6D15&fontAlignY=38&desc=BSc%20Computer%20Science%20(Data%20Analytics)&descAlignY=60&descSize=16&descColor=FEE39F&animation=fadeIn" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=24&duration=3000&pause=1200&color=AD6D15&center=true&vCenter=true&width=750&lines=every+dataset+has+a+plot+twist" alt="Typing SVG" />
@@ -106,4 +106,4 @@ Making questionable predictions with confidence intervals.
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FEE39F&height=100&section=footer&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FEE39F&height=150&section=footer&animation=fadeIn" />

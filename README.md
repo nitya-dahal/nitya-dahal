@@ -70,8 +70,19 @@ Making questionable predictions with confidence intervals.
 
 | Project | Description | Stack |
 |---|---|---|
-| [Airline Route Network Analytics](https://github.com/nitya-dahal/airline-route-network-sql) | SQL analytics on global airline route networks, with an Asia-Pacific regional focus | PostgreSQL · SQL |
+| [Airline Route Network Analytics](https://github.com/nitya-dahal/airline-route-network-analysis) | SQL analytics on global airline route networks, with an Asia-Pacific regional focus | PostgreSQL · SQL |
+| [Bank Customer Churn Prediction](https://github.com/nitya-dahal/churn-prediction-sas-viya) | 	Built Random Forest and Gradient Boosting models to predict customer churn | SAS Viya |
+| [Cybersecurity Breach Trends Dashboard](https://github.com/nitya-dahal/Global-Data-Breach-Analysis) | Power BI dashboard analyzing 350+ real-world data breaches | Power BI |
 | [Student Grade Analysis](https://github.com/nitya-dahal/grade-analysis-sas) | Data management & analysis on student grade data | SAS Studio |
+
+<p align="center"><img src="https://img.shields.io/badge/Applications_%26_AI-AD6D15?style=for-the-badge&logoColor=FBF5D2"/></p>
+
+| Project | Description | Stack |
+|---|---|---|
+| [Pythonic](https://github.com/nitya-dahal/pythonic-learning-platform) | Python Fundamentals Learning System built on Visual Studio Community | HTML, CSS |
+| [Clinic Management System](https://github.com/nitya-dahal/clinic-management-system-program) | Python application for managing clinic operations | Python |
+| [Car Parking System](https://github.com/nitya-dahal/apu-asc) | Object-oriented car parking management system | Java |
+| [Pet Care Chatbot](https://github.com/nitya-dahal/petcare-chatbot) | Conversational AI assistant for pet care guidance | Botpress |
 
 <p align="center"><img src="https://img.shields.io/badge/Systems_%26_Low--Level-79380B?style=for-the-badge&logoColor=FBF5D2"/></p>
 
@@ -80,15 +91,6 @@ Making questionable predictions with confidence intervals.
 | [Shape Generating System](https://github.com/nitya-dahal/nasm-shape-generator) | Shape-generating program written in NASM x86-64 assembly, with a Python version | NASM · Python |
 | [Cisco Networking Project](https://github.com/nitya-dahal/cisco-networking) | Network design and configuration project | Cisco |
 | [Linux Email System](https://github.com/nitya-dahal/linux-email-system) | Mail server setup across Ubuntu and Rocky Linux | Linux · Ubuntu · Rocky |
-
-<p align="center"><img src="https://img.shields.io/badge/Applications_%26_AI-AD6D15?style=for-the-badge&logoColor=FBF5D2"/></p>
-
-| Project | Description | Stack |
-|---|---|---|
-| [Clinic Management System](https://github.com/nitya-dahal/clinic-management-python) | Python application for managing clinic operations | Python |
-| [Pet Care Chatbot](https://github.com/nitya-dahal/petcare-chatbot) | Conversational AI assistant for pet care guidance | Botpress |
-| [AWS Career Pathway App](https://github.com/nitya-dahal/aws-career-pathway) | Cloud-hosted app for career pathway guidance | AWS |
-| [Car Parking System](https://github.com/nitya-dahal/car-parking-oop) | Object-oriented car parking management system | Java |
 
 ## Connect
 

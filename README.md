@@ -88,7 +88,8 @@ Making questionable predictions with confidence intervals.
 
 | Project | Description | Stack |
 |---|---|---|
-| [Shape Generating System](https://github.com/nitya-dahal/nasm-shape-generator) | Shape-generating program written in NASM x86-64 assembly, with a Python version | NASM · Python |
+| [Library Front Desk Management System](https://github.com/nitya-dahal/library-front-desk-management-system) | A PIN-protected library CLI for book checkouts, returns, loan sorting, and overdue fine calculation. | NASM |
+| [Shape Generating System](https://github.com/nitya-dahal/shape-generating-system) | Shape-generating program written in NASM x86-64 assembly, with a Python version | NASM · Python |
 | [Cisco Networking Project](https://github.com/nitya-dahal/cisco-networking) | Network design and configuration project | Cisco |
 | [Linux Email System](https://github.com/nitya-dahal/linux-email-system) | Mail server setup across Ubuntu and Rocky Linux | Linux · Ubuntu · Rocky |
 
@@ -96,9 +97,6 @@ Making questionable predictions with confidence intervals.
 
 <div align="center">
 
-<a href="https://www.github.com/nitya-dahal">
-  <img src="https://img.shields.io/badge/GitHub-441004?style=for-the-badge&logo=github&logoColor=FBF5D2" />
-</a>&nbsp;
 <a href="https://www.linkedin.com/in/nitya-dahal-">
   <img src="https://img.shields.io/badge/LinkedIn-79380B?style=for-the-badge&logo=linkedin&logoColor=FBF5D2" />
 </a>&nbsp;
